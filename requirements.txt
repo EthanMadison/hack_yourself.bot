@@ -1,0 +1,6 @@
+loguru==0.7.3
+peewee==3.17.8
+pyTelegramBotAPI==4.26.0
+python-dotenv==1.0.1
+requests==2.32.3
+telebot==0.0.5
